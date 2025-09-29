@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rakshitha C | Technical Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    /* Reset & Fonts */
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body {
+      line-height: 1.6;
+      color: #fff;
+      background: #0f1b2b;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Circuit-style animated background */
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0; left: 0;
+      width: 200%;
+      height: 200%;
+      background: linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px),
+                  linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px);
+      background-size: 50px 50px;
+      animation: moveLines 30s linear infinite;
+      z-index: -1;
+    }
+
+    @keyframes moveLines {
+      0% { transform: translate(0,0); }
+      100% { transform: translate(-100px,100px); }
+    }
+
+    .container { width: 90%; max-width: 1200px; margin: auto; }
+
+    /* Section Titles */
+    h2 { text-align: center; margin-bottom: 40px; font-size: 2.5rem; color: #FFD700; }
+    h3 { margin-bottom: 10px; color: #f0f0f0; }
+
+    /* Sections Styling & Spacing */
+    section { padding: 80px 20px; margin-bottom: 40px; border-radius: 15px; }
+    section:nth-of-type(odd) { background: rgba(255,255,255,0.03); }
+    section:nth-of-type(even) { background: rgba(255,255,255,0.05); }
+
+    /* About Me */
+    #about p { max-width: 800px; margin: 20px auto; font-size: 1.1rem; }
+
+    /* Skills */
+    #skills { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+    .skill { background: rgba(26,188,156,0.1); padding: 20px 30px; border-radius: 10px; font-weight: 600; transition: transform 0.3s; cursor: default; }
+    .skill:hover { transform: scale(1.1); }
+
+    /* Achievements & Recognition */
+    #achievements { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; }
+    .achievement { background: rgba(255,255,255,0.05); padding: 25px; border-radius: 12px; text-align: center; transition: transform 0.3s; }
+    .achievement i { font-size: 2.5rem; color: #FFD700; margin-bottom: 15px; }
+    .achievement:hover { transform: translateY(-10px); }
+
+    /* Experience */
+    #experience { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
+    .job { background: rgba(26,188,156,0.1); padding: 25px; border-radius: 12px; transition: transform 0.3s; }
+    .job i { font-size: 2rem; color: #FFD700; margin-bottom: 10px; }
+    .job p { margin: 5px 0; font-size: 0.95rem; }
+    .job:hover { transform: translateY(-10px); }
+
+    /* Projects */
+    #projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+    .project { background: rgba(255,255,255,0.05); padding: 25px; border-radius: 12px; transition: transform 0.3s; }
+    .project:hover { transform: scale(1.05); }
+    .project h4 { margin-bottom: 10px; color: #FFD700; }
+
+    /* Resume Button */
+    .resume-btn { display: inline-block; background: #1abc9c; color: #fff; padding: 12px 25px; border-radius: 50px; text-decoration: none; font-weight: 600; transition: background 0.3s; }
+    .resume-btn:hover { background: #16a085; }
+
+    /* Contact Form */
+    #contact form { max-width: 600px; margin: auto; display: flex; flex-direction: column; gap: 15px; }
+    #contact input, #contact textarea { padding: 12px; border-radius: 8px; border: none; outline: none; font-size: 1rem; }
+    #contact button { padding: 12px; border-radius: 50px; border: none; background: #FFD700; color: #000; font-weight: 600; cursor: pointer; transition: background 0.3s; }
+    #contact button:hover { background: #e6c200; }
+
+    /* Footer */
+    footer { text-align: center; padding: 20px; background: rgba(0,0,0,0.3); color: #fff; }
+
+    @media(max-width:768px){
+      h2 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- About Me -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I am a dedicated and enthusiastic Electronics and Communication Engineering student at Vidya Vikas Institute of Engineering and Technology, Mysore. With a strong passion for emerging technologies, I enjoy exploring innovative solutions and applying my knowledge to real-world projects. Skilled in programming, AI, and problem-solving, I thrive in collaborative environments where I can contribute to impactful and cutting-edge technology initiatives.</p>
+    </section>
+
+<!-- Skills Section -->
+<section id="skills" style="padding:60px 20px; background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); color:#fff; text-align:center;">
+  <h2 style="font-size:2.5rem; margin-bottom:30px;">Skills</h2>
+  
+  <div style="max-width:900px; margin:auto; display:flex; flex-wrap:wrap; justify-content:center; gap:12px;">
+    
+    <!-- Languages -->
+    <span style="background:#eec796; color:#111; padding:8px 14px; border-radius:25px; font-weight:600;">Java</span>
+    <span style="background:#9ec5e6; color:#0d0d0d; padding:8px 14px; border-radius:25px; font-weight:600;">Python</span>
+    <span style="background:#ccd5e6; color:#1c1b1b; padding:8px 14px; border-radius:25px; font-weight:600;">C</span>
+    <span style="background:#fbf4c4; color:#111; padding:8px 14px; border-radius:25px; font-weight:600;">JavaScript</span>
+    <span style="background:#e6a796; color:#111111; padding:8px 14px; border-radius:25px; font-weight:600;">HTML/CSS</span>
+    
+    <!-- Frameworks -->
+    <span style="background:#bbfcbd; color:#0e0d0d; padding:8px 14px; border-radius:25px; font-weight:600;">Streamlit</span>
+    <span style="background:#a1c5e9; color:#141414; padding:8px 14px; border-radius:25px; font-weight:600;">Scikit-learn</span>
+    
+    <!-- Tools -->
+    <span style="background:#efc3ba; color:#090909; padding:8px 14px; border-radius:25px; font-weight:600;">Git</span>
+    <span style="background:#b3ccf6; color:#090909; padding:8px 14px; border-radius:25px; font-weight:600;">Google Cloud Platform</span>
+    <span style="background:#f3b6b6; color:#090909; padding:8px 14px; border-radius:25px; font-weight:600;">VS Code</span>
+    <span style="background:#f8d4d1; color:#090909; padding:8px 14px; border-radius:25px; font-weight:600;">Matlab</span>
+    <span style="background:#d8ecfd; color:#090909; padding:8px 14px; border-radius:25px; font-weight:600;">Jupyter</span>
+    <span style="background:#e2b0eb; color:#090909; padding:8px 14px; border-radius:25px; font-weight:600;">Co-pilot</span>
+    <span style="background:#f1dcbd; color:#090909; padding:8px 14px; border-radius:25px; font-weight:600;">LT Spice</span>
+    <span style="background:#f3cabb; color:#090909; padding:8px 14px; border-radius:25px; font-weight:600;">Sci-lab</span>
+    <span style="background:#b1d9ee; color:#090909; padding:8px 14px; border-radius:25px; font-weight:600;">Spyder</span>
+    
+    <!-- Other Skills -->
+    <span style="background:#bfecf1; color:#111; padding:8px 14px; border-radius:25px; font-weight:600;">Logo Design</span>
+    <span style="background:#b8e5ba; color:#090909; padding:8px 14px; border-radius:25px; font-weight:600;">Communication</span>
+    <span style="background:#f6bccf; color:#090909; padding:8px 14px; border-radius:25px; font-weight:600;">Generative AI</span>
+    <span style="background:#f6e2a7; color:#111; padding:8px 14px; border-radius:25px; font-weight:600;">Prompt Engineering</span>
+    <span style="background:#b5dbed; color:#111; padding:8px 14px; border-radius:25px; font-weight:600;">Blog Writing</span>
+    <span style="background:#c7b7e5; color:#090909; padding:8px 14px; border-radius:25px; font-weight:600;">Article Writing</span>
+    <span style="background:#e6beb2; color:#090909; padding:8px 14px; border-radius:25px; font-weight:600;">Content Writing</span>
+    <span style="background:#d4eeb7; color:#111; padding:8px 14px; border-radius:25px; font-weight:600;">Problem Solving</span>
+
+  </div>
+</section>
+    <!-- Achievements & Recognition -->
+    <section id="achievements">
+      <h2>Achievements & Recognition</h2>
+      <div class="achievement">
+        <i class="fas fa-award"></i>
+        <h3>1st Place in Poster Presentation</h3>
+        <p>Annual Poster Presentation on "Applications & New Trends in Physics" @ VVIET, 2023.</p>
+      </div>
+      <div class="achievement">
+        <i class="fas fa-medal"></i>
+        <h3>2nd Place in Poster Presentation</h3>
+        <p>Annual Poster Presentation on "Applications & New Trends in Mathematics".</p>
+      </div>
+      <div class="achievement">
+        <i class="fas fa-lightbulb"></i>
+        <h3>2nd Place Virtual Poster Competition</h3>
+        <p>"Leveraging Technology for a Better Tomorrow"@ K.L.E. Institute of Technology.</p>
+      </div>
+      <div class="achievement">
+        <i class="fas fa-user-check"></i>
+        <h3>IEEE IC Voter Engagement Program</h3>
+        <p>Selected as Student Ambassador to support outreach and engagement initiatives.</p>
+      </div>
+      <div class="achievement">
+        <i class="fab fa-windows"></i>
+        <h3>Microsoft Learn Student Ambassador</h3>
+        <p>Global tech community membership: Networking, mentoring, and open-source support.</p>
+      </div>
+      <div class="achievement">
+        <i class="fas fa-female"></i>
+        <h3>Member - Women Techmakers</h3>
+        <p>Promoting women in tech through initiatives and community support.</p>
+      </div>
+      <div class="achievement">
+        <i class="fas fa-globe"></i>
+        <h3>Ambassador - IEEE YESIST12</h3>
+        <p>Leading and participating in global IEEE student programs and workshops.</p>
+      </div>
+      <div class="achievement">
+        <i class="fas fa-user-graduate"></i>
+        <h3>Student Member - IEEE</h3>
+        <p>Active member of IEEE, participating in events and learning opportunities.</p>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="job">
+        <i class="fas fa-robot"></i>
+        <h3>AI Intern</h3>
+        <p><strong>Edunet Foundation | Feb 2025 - Mar 2025</strong></p>
+        <p>Developed AI solutions like a Personal Fitness Tracker using machine learning for personalized insights.</p>
+      </div>
+      <div class="job">
+        <i class="fas fa-code"></i>
+        <h3>AI & ML Intern</h3>
+        <p><strong>AICTE | Feb 2025 - Mar 2025</strong></p>
+        <p>Built a Python chatbot with NLP, including intent recognition and dynamic responses.</p>
+      </div>
+      <div class="job">
+        <i class="fab fa-github"></i>
+        <h3>Contributor</h3>
+        <p><strong>GirlScript Summer of Code | Oct 2024 - Nov 2024</strong></p>
+        <p>Contributed to open-source projects, enhancing skills and collaborating with peers.</p>
+      </div>
+      <div class="job">
+        <i class="fas fa-microphone"></i>
+        <h3>Internship</h3>
+        <p><strong>NewroKaaya Innovative Solutions | Aug 2024 - Nov 2024</strong></p>
+        <p>Developed a TTS clone and applied ML algorithms for system training.</p>
+      </div>
+      <div class="job">
+        <i class="fas fa-graduation-cap"></i>
+        <h3>Pragati: Path to Future</h3>
+        <p><strong>Infosys Springboard | Mar 2024 - Jul 2024</strong></p>
+        <p>Gained industry insights, skills, and mentorship for career growth.</p>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project">
+        <i class="fas fa-dumbbell"></i>
+        <h4>Personal Fitness Tracker</h4>
+        <p>Python-based tracker using ML to provide personalized health insights.</p>
+        <a href="https://github.com/Innovation-maker/Implementation-of-personal-fitness-tracker" target="_blank" style="color:#FFD700; text-decoration:none;">
+          <i class="fab fa-github"></i> GitHub
+        </a>
+      </div>
+      <div class="project">
+        <i class="fas fa-robot"></i>
+        <h4>NLP Chatbot</h4>
+        <p>NLP chatbot using logistic regression and Streamlit UI with chat history.</p>
+        <a href="https://github.com/Innovation-maker/Chatbot_using_NLP" target="_blank" style="color:#FFD700; text-decoration:none;">
+          <i class="fab fa-github"></i> GitHub
+        </a>
+      </div>
+    </section>
+
+    <!-- Resume Download -->
+    <section id="resume" style="text-align:center;">
+      <h2>Download Resume</h2>
+      <p>Please enter your Name and Email to access the resume.</p>
+      <form id="resumeForm" method="POST" target="hidden_iframe" onsubmit="triggerDownload(event)" style="max-width:420px; margin:auto; display:flex; flex-direction:column; gap:12px;">
+        <input type="text" name="entry.1227366487" placeholder="Your Name" required style="padding:12px; border-radius:8px; border:none;">
+        <input type="email" name="entry.1449905563" placeholder="Your Email" required style="padding:12px; border-radius:8px; border:none;">
+        <button type="submit" style="padding:12px; border-radius:50px; border:none; background:#FFD700; color:#000; font-weight:600; cursor:pointer;">Submit & Download</button>
+      </form>
+      <iframe name="hidden_iframe" style="display:none;"></iframe>
+      <div style="margin-top:14px;">
+        <a id="downloadFallback" href="https://drive.google.com/file/d/13Sj9Hztvfpufklrt2bJCl3eOUo-omBVZ/view?usp=drive_link" download style="display:none; color:#1abc9c; font-weight:600;">
+          <i class="fas fa-download"></i> Click here if download doesn't start
+        </a>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    &copy; 2025 Rakshitha C. All rights reserved.
+  </footer>
+
+<script>
+function triggerDownload(e){
+  setTimeout(function(){
+    const link = document.createElement('a');
+    link.href = 'https://drive.google.com/file/d/13Sj9Hztvfpufklrt2bJCl3eOUo-omBVZ/view?usp=drive_link';
+    link.download = 'Rakshitha_Resume.pdf';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    document.getElementById('downloadFallback').style.display = 'inline-block';
+  }, 700);
+}
+</script>
+</body>
+</html>

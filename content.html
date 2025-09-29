@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rakshitha C | Content Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body {
+      line-height: 1.6;
+      color: #fff;
+      background: #1a1a2e;
+      overflow-x: hidden;
+    }
+    .container { width: 90%; max-width: 1200px; margin: auto; }
+
+    h2 { text-align: center; margin-bottom: 40px; font-size: 2.5rem; color: #FFD700; }
+    h3 { margin-bottom: 20px; color: #FFD700; text-align: center; }
+
+    section { padding: 80px 20px; margin-bottom: 40px; border-radius: 15px; }
+    section:nth-of-type(odd) { background: rgba(255,255,255,0.03); }
+    section:nth-of-type(even) { background: rgba(255,255,255,0.05); }
+
+    #about p { max-width: 850px; margin: 20px auto; font-size: 1.1rem; text-align: center; }
+
+    /* Skills Section */
+    #skills {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      border-radius: 20px;
+      padding: 60px 30px;
+    }
+    .skills-category {
+      margin-bottom: 50px;
+    }
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+    .skill {
+      padding: 12px 20px;
+      border-radius: 30px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #111;
+      transition: all 0.3s ease;
+      cursor: default;
+    }
+    .skill i { font-size: 1.1rem; }
+    .skill:hover {
+      transform: translateY(-6px) scale(1.05);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+    }
+
+    /* Experience */
+    #experience { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
+    .job {
+      background: rgba(255,255,255,0.08);
+      padding: 25px;
+      border-radius: 12px;
+      transition: transform 0.3s;
+      text-align: center;
+    }
+    .job:hover { transform: translateY(-10px); }
+    .job i { font-size: 2.5rem; color: #FFD700; margin-bottom: 15px; }
+    .job h3 { color: #FFD700; margin-bottom: 10px; }
+
+    /* Portfolio Highlights */
+    #works { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 25px; }
+    .work {
+      background: rgba(255,255,255,0.05);
+      padding: 25px;
+      border-radius: 15px;
+      transition: transform 0.3s, box-shadow 0.3s;
+      text-align: center;
+    }
+    .work:hover { transform: translateY(-10px); box-shadow: 0 8px 20px rgba(0,0,0,0.5); }
+    .work i { font-size: 2.2rem; margin-bottom: 15px; color: #00e6ff; }
+    .work h4 { margin-bottom: 12px; color: #FFD700; }
+    .work p { margin-bottom: 15px; font-size: 0.95rem; color: #ccc; }
+    .work a {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #FFD700;
+      color: #000;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+    .work a:hover { background: #e6c200; }
+
+    footer { text-align: center; padding: 20px; background: rgba(0,0,0,0.3); color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- About Me -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Engineering student skilled in tech writing and digital content creation. Experienced in writing blogs, app content, and open-source documentation. Proficient in WordPress, Canva, Notion, and Grammarly. Able to explain technical topics clearly for diverse audiences. Open to freelance tech content writing roles.</p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <h2>Skills</h2>
+
+      <!-- Tools & Platforms -->
+<div class="skills-category">
+  <h3>🔧 Tools & Platforms</h3>
+  <div class="skills-grid">
+    <div class="skill" style="background:linear-gradient(135deg,#ffe6e6,#fff5f5);"><i class="fas fa-spell-check"></i> Grammarly</div>
+    <div class="skill" style="background:linear-gradient(135deg,#e6f7ff,#f0fbff);"><i class="fas fa-sticky-note"></i> Notion</div>
+    <div class="skill" style="background:linear-gradient(135deg,#fff9e6,#fffdf2);"><i class="fas fa-search"></i> SEO</div>
+    <div class="skill" style="background:linear-gradient(135deg,#fff0e6,#fff7f2);"><i class="fas fa-paint-brush"></i> Canva</div>
+    <div class="skill" style="background:linear-gradient(135deg,#edf6ff,#f8fbff);"><i class="fab fa-wordpress"></i> WordPress</div>
+    <div class="skill" style="background:linear-gradient(135deg,#f0ffe6,#f9fff2);"><i class="fas fa-robot"></i> AI Tools</div>
+    <div class="skill" style="background:linear-gradient(135deg,#fff7e6,#fffcf2);"><i class="fab fa-medium"></i> Medium</div>
+  </div>
+</div>
+
+<!-- Content & Communication -->
+<div class="skills-category">
+  <h3>📝 Content & Communication</h3>
+  <div class="skills-grid">
+    <div class="skill" style="background:linear-gradient(135deg,#e6fff5,#f2fffa);"><i class="fas fa-pen"></i> Content Development</div>
+    <div class="skill" style="background:linear-gradient(135deg,#f9e6ff,#fbf2ff);"><i class="fas fa-pen-fancy"></i> Online Content Creation</div>
+    <div class="skill" style="background:linear-gradient(135deg,#ffe6f2,#fff5fa);"><i class="fas fa-rss"></i> Blog Writing</div>
+    <div class="skill" style="background:linear-gradient(135deg,#f2e6ff,#f9f5ff);"><i class="fas fa-file-alt"></i> Content Writing</div>
+    <div class="skill" style="background:linear-gradient(135deg,#fffce6,#fffef2);"><i class="fas fa-file-alt"></i> Technical Writing</div>
+    <div class="skill" style="background:linear-gradient(135deg,#ffeede,#fff8f2);"><i class="fas fa-bullhorn"></i> SEO Writing</div>
+    <div class="skill" style="background:linear-gradient(135deg,#f5f5f5,#ffffff);"><i class="fas fa-lightbulb"></i> Prompt Engineering</div>
+    <div class="skill" style="background:linear-gradient(135deg,#f2ffe6,#f8fff2);"><i class="fas fa-users"></i> Teamwork</div>
+    <div class="skill" style="background:linear-gradient(135deg,#e6f0ff,#f2f6ff);"><i class="fas fa-comment-dots"></i> Written Communication</div>
+    <div class="skill" style="background:linear-gradient(135deg,#fffde6,#fffff2);"><i class="fas fa-chalkboard-teacher"></i> Presentation Design</div>
+    <div class="skill" style="background:linear-gradient(135deg,#e6fff9,#f2fffb);"><i class="fas fa-microphone"></i> Presentation Skill</div>
+    <div class="skill" style="background:linear-gradient(135deg,#f9e6ff,#fbf5ff);"><i class="fas fa-project-diagram"></i> Technical Communication</div>
+    <div class="skill" style="background:linear-gradient(135deg,#ffe6ec,#fff5f8);"><i class="fas fa-tv"></i> Technical Presentation</div>
+    <div class="skill" style="background:linear-gradient(135deg,#e6f7ff,#f2fbff);"><i class="fas fa-comments"></i> Communication</div>
+  </div>
+</div>
+
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <div class="job">
+        <i class="fas fa-pen-nib"></i>
+        <h3>Core Team Member, App Content Writer</h3>
+        <p><strong>GirlScript Summer of Code | Apr 2025 – Present</strong></p>
+        <p>Co-created and optimized app content strategy, improving user engagement by 20% (estimated) over the project cycle.</p>
+      </div>
+
+      <div class="job">
+        <i class="fas fa-users"></i>
+        <h3>Content Volunteer</h3>
+        <p><strong>IEEE YESIST12 | Jan 2025 – Feb 2025</strong></p>
+        <p>Created engaging, impactful content that resonated with the audience and represented the YESIST12 initiative’s vision.</p>
+      </div>
+    </section>
+
+    <!-- Portfolio Highlights -->
+    <section id="works">
+      <h2>Portfolio Highlights</h2>
+
+      <div class="work">
+        <i class="fas fa-blog"></i>
+        <h4>GeeksforGeeks Blog</h4>
+        <p>Published article on GeeksforGeeks platform covering technical insights.</p>
+        <a href="https://www.geeksforgeeks.org/community/post/51122/text-to-speech-translator/" target="_blank">View Work</a>
+      </div>
+
+      <div class="work">
+        <i class="fab fa-medium"></i>
+        <h4>Medium Blog</h4>
+        <p>Shared insights and guides on technology and content creation.</p>
+        <a href="https://medium.com/@crakshitha.ds2s" target="_blank">View Work</a>
+      </div>
+
+      <div class="work">
+        <i class="fas fa-book-open"></i>
+        <h4>Infosys Springboard Article 1</h4>
+        <p>Professional development article published on Infosys Springboard platform.</p>
+        <a href="https://infyspringboard.onwingspan.com/web/en/app/social/blogs_v2/3d0b9850-fc09-11ef-9d6e-d1df183842f9" target="_blank">View Work</a>
+      </div>
+
+      <div class="work">
+        <i class="fas fa-book-open"></i>
+        <h4>Infosys Springboard Article 2</h4>
+        <p>Technical content contribution focusing on industry insights.</p>
+        <a href="https://infyspringboard.onwingspan.com/web/en/app/social/blogs_v2/7b9080d0-83e2-11ef-915a-075b8e7a0fb4" target="_blank">View Work</a>
+      </div>
+
+      <div class="work">
+        <i class="fas fa-book-open"></i>
+        <h4>Infosys Springboard Article 3</h4>
+        <p>Educational article written to enhance peer learning and engagement.</p>
+        <a href="https://infyspringboard.onwingspan.com/web/en/app/social/blogs_v2/186cc280-7419-11ef-aea8-f5e7fe7468ef" target="_blank">View Work</a>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    &copy; 2025 Rakshitha C. All rights reserved.
+  </footer>
+</body>
+</html>
